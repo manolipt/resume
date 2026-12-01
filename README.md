@@ -13,6 +13,6 @@
 ## Build
 
 ```sh
-xelatex main.tex && xelatex main.tex   # (second run draws the timeline)
+latexmk -xelatex -outdir=build main.tex
 ```
 
