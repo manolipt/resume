@@ -1,10 +1,11 @@
-# Resume (XeLaTeX)
+# LaTex Resume Source Code
 
 ## Directory Structure
 
 ```text
   main.tex                 content only (uses the building blocks listed at its top)
-  private.example.tex      example private values to compile into the resume. overridden by private.tex if present
+  private.example.tex      example private values to compile into the resume.
+                           overridden by private.tex if present
   resume.sty               resume layout: header band, timeline, entry/skill rows, references
   design.sty               core design tokens (colors, fonts, type scale, icons, page defaults);
                            reusable by any branded document via \usepackage{design}
